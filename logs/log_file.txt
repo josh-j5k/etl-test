@@ -1,0 +1,11 @@
+2026-Aug-21-11:41:13,Starting process
+2026-Aug-21-11:41:13,Extracting data from all .csv files
+2026-Aug-21-11:41:13,Extraction completed
+2026-Aug-21-11:41:13,Extracting data from all .json files
+2026-Aug-21-11:41:13,Extraction completed
+2026-Aug-21-11:41:13,Extracting data from all .xml files
+2026-Aug-21-11:41:13,Extraction completed
+2026-Aug-21-11:41:13,Transformation started
+2026-Aug-21-11:41:13,Transformation completed
+2026-Aug-21-11:41:13,Loading data into csv file
+2026-Aug-21-11:41:13,Loading completed
